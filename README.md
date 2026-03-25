@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hi, I'm Alan
 
-<!--
-**abaines-vt/abaines-vt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **⚠️ Notice:** This is a legacy account previously used for past academic or professional work. It is no longer actively monitored or maintained.
 
-Here are some ideas to get you started:
+You can find my active open-source contributions, current projects, and primary activity over on my main personal account.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👉 [Find my active profile at @abaines](https://github.com/abaines) 👈
+
+---
+
+**About Me**
+I am a Senior Software Engineer passionate about Developer Experience (DevEx), CI/CD automation, and building robust, sustainable systems. 🧡
+
+If you need to reach me regarding legacy code or past projects associated with this account, please connect with me through my [primary GitHub profile](https://github.com/abaines).
